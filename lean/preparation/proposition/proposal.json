@@ -1,0 +1,75 @@
+{
+  "clauses": [
+    {
+      "excerpt": "%S A056777 65,209,11009,38009,680609,2205209,3515609,4347209,10595009,12006209,",
+      "id": "source-1",
+      "lean_fragment": "def wishpool_target_prop : Prop :=\n  ∀ n : ℕ, n ≤ 3061962209 →\n    (a056777Member n ↔ n ∈ [65, 209, 11009, 38009, 680609, 2205209, 3515609, 4347209, 10595009, 12006209, 31979009, 89019209, 169130009, 244766009, 247590209, 258084209, 325622009, 357777209, 377330609, 441630209, 496175609, 640343009, 1006475609, 1214174009, 1917126209, 2636309009, 3061962209])",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "written-result",
+  "producer_operation": "site-publication-a29311246d7844e42e513378ccb38835aeedafce",
+  "reading": {
+    "en": {
+      "contribution": "Freeze the complete displayed prefix as a finite membership equivalence with both jump conditions.",
+      "credit": "The sequence is credited to Labos Elemer and its listed contributors.",
+      "motivation": "Compare composite jump solutions with the arithmetic descriptions in the frozen sequence.",
+      "statement": "The first twenty-seven displayed integers are exactly the qualifying composite integers through the last displayed entry.",
+      "title": "The first entries with simultaneous arithmetic jumps"
+    },
+    "zh": {
+      "contribution": "用双跳条件的有限成员等价式固定原表的完整前缀。",
+      "credit": "按固定数列及所引论文标注原作者和后续研究者。",
+      "motivation": "核对固定数列中的合数跳跃条件及其算术描述。",
+      "statement": "截至表中末项，满足双跳条件的合数恰为所列的二十七项。",
+      "title": "双算术函数同时跳跃的首批数列项"
+    }
+  },
+  "repository": "lean4human/L4H-20261214-025756-2690-InitialSimultaneousArithmeticJumpSequence",
+  "review_scope": {
+    "boundary_cases": "The finite upper endpoint is included. Zero and one are excluded by the compositeness condition.",
+    "correspondence": {
+      "conclusion": "Freeze the complete displayed prefix as a finite membership equivalence with both jump conditions.",
+      "correspondence": "The target applies the member and prime-quadruplet predicates to the exact quantified range in the cited passage.",
+      "definitions": "The member predicate combines compositeness and both exact jump equations.",
+      "hypotheses": "Natural integers at most the final displayed entry are tested against the complete printed list.",
+      "reviewer": "site-review-2Ev7CnKdDe_pq7vCKi50ZnIddQYiFy2JjoqJI0vOpCM",
+      "scope": "The finite upper endpoint is included. Zero and one are excluded by the compositeness condition.",
+      "source_statement": "Freeze the complete displayed prefix as a finite membership equivalence with both jump conditions."
+    },
+    "dependencies": "Uses Mathlib’s natural-number totient, positive divisors, primality and sums.",
+    "domains": "Natural integers at most the final displayed entry are tested against the complete printed list.",
+    "nonvacuity": "All twenty-seven displayed terms admit independently checked prime quadruplets. The published exhaustive search lists the same initial terms.",
+    "preparer": "site-publication-a29311246d7844e42e513378ccb38835aeedafce",
+    "reviewer": "site-review-2Ev7CnKdDe_pq7vCKi50ZnIddQYiFy2JjoqJI0vOpCM",
+    "source_sha256": "8698394ee6edc8d078f704a80359cd77bfb361bd9aa8be9558c9ccb183fe3e01",
+    "target_digest": "64aeb36d79e358b9364598608d6ae98219a6fe365079363611ea3417b61524fe"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "Labos Elemer"
+    ],
+    "locator": "Terms, lines 2 through 4",
+    "path": "README.md",
+    "prior_credit": "The sequence is credited to Labos Elemer and its listed contributors.",
+    "revision": "a29311246d7844e42e513378ccb38835aeedafce",
+    "sha256": "8698394ee6edc8d078f704a80359cd77bfb361bd9aa8be9558c9ccb183fe3e01"
+  },
+  "source_digest": "8698394ee6edc8d078f704a80359cd77bfb361bd9aa8be9558c9ccb183fe3e01",
+  "sources": {
+    "README.md": {
+      "sha256": "8698394ee6edc8d078f704a80359cd77bfb361bd9aa8be9558c9ccb183fe3e01"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib.Data.Nat.Totient\nimport Mathlib.NumberTheory.Divisors\n\nopen scoped BigOperators\n\ndef a056777Sigma (n : ℕ) : ℕ := ∑ d ∈ n.divisors, d\n\ndef a056777Member (n : ℕ) : Prop :=\n  1 < n ∧ ¬ n.Prime ∧ (n + 12).totient = n.totient + 12 ∧\n  a056777Sigma (n + 12) = a056777Sigma n + 12\n\ndef a056777PrimeQuartet (p : ℕ) : Prop :=\n  p.Prime ∧ (p + 2).Prime ∧ (p + 6).Prime ∧ (p + 8).Prime\n\ndef wishpool_target_prop : Prop :=\n  ∀ n : ℕ, n ≤ 3061962209 →\n    (a056777Member n ↔ n ∈ [65, 209, 11009, 38009, 680609, 2205209, 3515609, 4347209, 10595009, 12006209, 31979009, 89019209, 169130009, 244766009, 247590209, 258084209, 325622009, 357777209, 377330609, 441630209, 496175609, 640343009, 1006475609, 1214174009, 1917126209, 2636309009, 3061962209])\n",
+    "state": "preparing",
+    "target_digest": "64aeb36d79e358b9364598608d6ae98219a6fe365079363611ea3417b61524fe"
+  },
+  "target_id": "proposition"
+}

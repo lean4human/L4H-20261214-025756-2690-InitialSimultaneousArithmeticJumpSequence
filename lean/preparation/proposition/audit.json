@@ -1,0 +1,25 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "零和一在成员谓词的第一项被排除。数表最后一项明确列入，闭区间外没有额外主张。",
+      "clause": "source-1",
+      "conclusion": "等价式同时证明表内数字满足定义，并排除该上界内所有表外数字。逐一核对了二十七项和原表顺序。",
+      "definitions": "成员谓词明确检查大于一且非素数，并对同一自然数及其加十二的结果比较欧拉函数与正因数之和。",
+      "dependencies": "Mathlib 的 Nat.totient 数互素剩余类，Nat.divisors 枚举正因数，有限和构成除数和。",
+      "hypotheses": "唯一额外的输入条件是数表所给的闭区间上界。合数条件与两个等式都保留在等价式左侧。",
+      "nonvacuity": "六十五和二百零九均为已独立计算的成员。枚举许可范围内的起始素数给出表中全部二十七个见证。",
+      "quantifiers": "对任意自然数逐项检查，没有先要求该数来自素数四元组。外层的上界与第三行数表的末项相同。",
+      "scope_and_credit": "目标对应 OEIS A056777 第三十版的前缀。Choudhury 与 Wei 第四版第 4 节给出覆盖该区间的计算，附录 A 列出结果。",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "78181a1c2f8d619d7b211224256a200c7a978d48ae830a16250f0d9663ad1ead",
+  "repository": "lean4human/L4H-20261214-025756-2690-InitialSimultaneousArithmeticJumpSequence",
+  "reviewer_operation": "site-review-2Ev7CnKdDe_pq7vCKi50ZnIddQYiFy2JjoqJI0vOpCM",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "对固定版第二至五行逐项核对后，有限目标覆盖了有界正向成员与反向排除，闭端点与原数表完全一致。原始序列以及后续发表的计算证据各自署名。",
+  "source_digest": "8698394ee6edc8d078f704a80359cd77bfb361bd9aa8be9558c9ccb183fe3e01",
+  "target_id": "proposition"
+}
