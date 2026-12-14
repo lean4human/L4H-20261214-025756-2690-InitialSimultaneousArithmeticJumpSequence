@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261214-025756-2690-InitialSimultaneousArithmeticJumpSequence",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "64aeb36d79e358b9364598608d6ae98219a6fe365079363611ea3417b61524fe",
+      "source": {
+        "revision": "a29311246d7844e42e513378ccb38835aeedafce",
+        "path": "README.md",
+        "sha256": "8698394ee6edc8d078f704a80359cd77bfb361bd9aa8be9558c9ccb183fe3e01",
+        "authors": [
+          "Labos Elemer"
+        ],
+        "locator": "Terms, lines 2 through 4",
+        "prior_credit": "The sequence is credited to Labos Elemer and its listed contributors."
+      },
+      "reading": {
+        "en": {
+          "statement": "The first twenty-seven displayed integers are exactly the qualifying composite integers through the last displayed entry.",
+          "title": "The first entries with simultaneous arithmetic jumps",
+          "value": "Freeze the complete displayed prefix as a finite membership equivalence with both jump conditions."
+        },
+        "zh": {
+          "statement": "截至表中末项，满足双跳条件的合数恰为所列的二十七项。",
+          "title": "双算术函数同时跳跃的首批数列项",
+          "value": "用双跳条件的有限成员等价式固定原表的完整前缀。"
+        }
+      }
+    }
+  }
 }
