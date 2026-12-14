@@ -12,18 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "written-result",
-      "state": "preparing",
-      "target_digest": "64aeb36d79e358b9364598608d6ae98219a6fe365079363611ea3417b61524fe",
-      "source": {
-        "revision": "a29311246d7844e42e513378ccb38835aeedafce",
-        "path": "README.md",
-        "sha256": "8698394ee6edc8d078f704a80359cd77bfb361bd9aa8be9558c9ccb183fe3e01",
-        "authors": [
-          "Labos Elemer"
-        ],
-        "locator": "Terms, lines 2 through 4",
-        "prior_credit": "The sequence is credited to Labos Elemer and its listed contributors."
-      },
       "reading": {
         "en": {
           "statement": "The first twenty-seven displayed integers are exactly the qualifying composite integers through the last displayed entry.",
@@ -35,7 +23,43 @@
           "title": "双算术函数同时跳跃的首批数列项",
           "value": "用双跳条件的有限成员等价式固定原表的完整前缀。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "The finite upper endpoint is included. Zero and one are excluded by the compositeness condition.",
+        "correspondence": {
+          "conclusion": "Freeze the complete displayed prefix as a finite membership equivalence with both jump conditions.",
+          "correspondence": "The target applies the member and prime-quadruplet predicates to the exact quantified range in the cited passage.",
+          "definitions": "The member predicate combines compositeness and both exact jump equations.",
+          "hypotheses": "Natural integers at most the final displayed entry are tested against the complete printed list.",
+          "reviewer": "site-review-2Ev7CnKdDe_pq7vCKi50ZnIddQYiFy2JjoqJI0vOpCM",
+          "scope": "The finite upper endpoint is included. Zero and one are excluded by the compositeness condition.",
+          "source_statement": "Freeze the complete displayed prefix as a finite membership equivalence with both jump conditions."
+        },
+        "dependencies": "Uses Mathlib’s natural-number totient, positive divisors, primality and sums.",
+        "domains": "Natural integers at most the final displayed entry are tested against the complete printed list.",
+        "evidence": {
+          "audit_sha256": "2dbb18595acc4cfe6152c2993987ba6c9c809929438fdf01d8d8b6083f34bc07",
+          "owner_pull_request": 1,
+          "proposal_sha256": "78181a1c2f8d619d7b211224256a200c7a978d48ae830a16250f0d9663ad1ead"
+        },
+        "nonvacuity": "All twenty-seven displayed terms admit independently checked prime quadruplets. The published exhaustive search lists the same initial terms.",
+        "preparer": "site-publication-a29311246d7844e42e513378ccb38835aeedafce",
+        "reviewer": "site-review-2Ev7CnKdDe_pq7vCKi50ZnIddQYiFy2JjoqJI0vOpCM",
+        "source_sha256": "8698394ee6edc8d078f704a80359cd77bfb361bd9aa8be9558c9ccb183fe3e01",
+        "target_digest": "64aeb36d79e358b9364598608d6ae98219a6fe365079363611ea3417b61524fe"
+      },
+      "source": {
+        "authors": [
+          "Labos Elemer"
+        ],
+        "locator": "Terms, lines 2 through 4",
+        "path": "README.md",
+        "prior_credit": "The sequence is credited to Labos Elemer and its listed contributors.",
+        "revision": "a29311246d7844e42e513378ccb38835aeedafce",
+        "sha256": "8698394ee6edc8d078f704a80359cd77bfb361bd9aa8be9558c9ccb183fe3e01"
+      },
+      "state": "ready",
+      "target_digest": "64aeb36d79e358b9364598608d6ae98219a6fe365079363611ea3417b61524fe"
     }
   }
 }
